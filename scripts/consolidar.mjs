@@ -62,7 +62,12 @@ export function chaveProduto({ nomeOriginal, categoria, condicao }) {
   // isso, o mesmo aparelho entrava duas vezes.
   // Sem \b: a EasyStore escreve "Redmi15C" colado, e \b não existe entre
   // letra e dígito — o produto não casava com o "Redmi 15C" do catálogo.
+  // 07/12/2026: "Xiaomi 15 12/256" (topo de linha, R$4.250) virava a mesma
+  // chave do "Redmi 15 8/256" (R$1.030) e o Redmi ia a R$5.100. O Xiaomi
+  // numerado sem Redmi/Poco/Note é outro aparelho: marca fica na chave.
+  const xiaomiTopo = /xiaomi\s*\d/.test(n) && !/redmi|poco|note/.test(n);
   n = n.replace(/(iphone|apple|redmi|xiaomi)/g, ' ');
+  if (xiaomiTopo) n = `xiaomi ${n}`;
 
   // Separa número colado em letra: "17pro" -> "17 pro", "15c" fica "15 c".
   n = n
@@ -76,6 +81,9 @@ export function chaveProduto({ nomeOriginal, categoria, condicao }) {
   n = n
     .replace(/\b\d{2,4}\s*(gb|tb)\b/g, ' ')
     .replace(/\b\d{1,2}\s*\/\s*\d{2,4}\b/g, ' ')
+    // "4/128GB" (RAM colada na capacidade com GB): o GB sai acima e sobrava
+    // "4/" — o Redmi 17 avulso de 07/12 não casava com o "Redmi 17 4/128".
+    .replace(/\b\d{1,2}\s*\/(?!\s*\d)/g, ' ')
     .replace(/[^a-z0-9\s]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
