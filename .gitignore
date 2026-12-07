@@ -5,3 +5,4 @@ public/
 .env*
 *.pem
 *.key
+scripts/bin/
