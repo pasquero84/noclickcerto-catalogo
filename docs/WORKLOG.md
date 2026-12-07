@@ -250,3 +250,11 @@ Sessão-dona do catálogo aberta pela revisão geral (DEC-2026-029).
 - Ensaio no catálogo da main (dcdcac8): 231 visíveis mudam (185 celulares só +R$0,90). Aplicar: mesclar na main, `bun scripts/reprecificar.mjs --aplicar`, commit e push — só com o ok digitado do Stefano.
 - (fim do dia) Stefano, direto nesta sessão: margem do não-celular sobe pra 35% no Pix e 46% no crédito 10x (era 30%/40%). Resto da regra igual.
 - (fim do dia, 2) Stefano: Apple Watch e iPad mantêm a margem antiga ("é um produto da Apple"); 35%/46% só pro acessório menor — fone, tag, caixinha de som, cabo, fonte, Pencil (`ehAcessorio` em precos.mjs). MacBook, tablet, robô e console também ficam na margem antiga. Todos seguem com o final ,90.
+
+## 2026-12-07 — Claude (Opus 5.5) — catálogo atualizado depois de 1 mês parado
+- Leitor dos fornecedores estava fora desde 04/11 (aparelho removido do WhatsApp + versão do WhatsApp Web velha no Baileys). Repareado pelo Stefano por QR; `server.mjs` agora busca a versão atual a cada conexão.
+- Tabelas da EasyStore de hoje lidas do app do WhatsApp (09:29 Xiaomi/Realme, 09:57 seminovos, 10:38 novidades, avulsos) e ingeridas: commits 967017d e a2632da.
+- Margem (Stefano): celular até R$4.000 de custo = Pix custo + R$700; cartão (+11%) e link (+17%) continuam sobre custo + R$650. Acima de R$4.000 e acessórios sem mudança. Reprecificado o catálogo todo (024cee2, 113 itens).
+- `consolidar.mjs`: "Xiaomi 15" não colide mais com "Redmi 15"; "4/128GB" casa com "4/128".
+- Leitor: postagem avulsa (1 a 3 linhas com preço) também atualiza o catálogo, cada uma num arquivo `AAAA-MM-DD_FORxxx-avulso-HHMMSS.txt`.
+- Ficaram de fora (sem categoria no site): Hotwav, robôs aspiradores, JBL Partybox, receptor, Xiaomi Tag (abaixo do piso de preço).
