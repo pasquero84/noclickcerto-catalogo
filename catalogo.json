@@ -3,7 +3,7 @@
     "sistema": "NoClickCerto",
     "versao": "2.0",
     "ultima_atualizacao": "2026-12-07",
-    "total_produtos": 301,
+    "total_produtos": 302,
     "whatsapp": "5512991048039",
     "instagram": "@noclickcerto.oficial",
     "prazo_entrega": "Até 3 dias úteis",
@@ -9147,6 +9147,37 @@
       "cotacoes": {
         "FOR001": {
           "custo": 1200,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "XMI-0090",
+      "nome": "Xiaomi 15 12/256",
+      "categoria": "Xiaomi",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 4250,
+      "preco_venda": 5662.9,
+      "preco_pix": 5100.9,
+      "preco_cartao": 5662.9,
+      "preco_link": 5968.9,
+      "preco_10x": 596.89,
+      "lucro_pix": 850.9,
+      "lucro_cartao": 850.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 4250,
           "data": "2026-12-07"
         }
       },
