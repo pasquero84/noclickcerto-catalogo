@@ -30,18 +30,18 @@ test('acessório menor até R$4.000: Pix = custo×1,35 e 10x = custo×1,46, em ,
 test('Apple Watch, iPad, MacBook, tablet, robô: margem antiga (R$650/R$850, cartão +11%, link +17%)', () => {
   for (const cat of ['Apple Watch', 'iPad', 'MacBook', 'Tablet', 'Robô', 'Console']) {
     const p = calcPrecos(2949, cat, 'x');
-    assert.equal(p.preco_pix, 3599.9, cat);
-    assert.equal(p.preco_cartao, 3995.9, cat); // 3599,90 × 1,11 = 3995,89
-    assert.equal(p.preco_link, 4211.9, cat); // 3599,90 × 1,17 = 4211,88
+    assert.equal(p.preco_pix, 3649.9, cat); // Pix R$700 (07/12)
+    assert.equal(p.preco_cartao, 3995.9, cat); // crédito segue sobre R$650: 3599,90 × 1,11
+    assert.equal(p.preco_link, 4211.9, cat); // 3599,90 × 1,17
   }
   assert.equal(calcPrecos(7750, 'MacBook', 'MacBook Air M5').preco_pix, 8600.9);
-  assert.equal(calcPrecos(1275, 'Xiaomi', 'Redmi Pad 2 256GB cinza').preco_pix, 1925.9);
+  assert.equal(calcPrecos(1275, 'Xiaomi', 'Redmi Pad 2 256GB cinza').preco_pix, 1975.9);
 });
 
-test('celular: R$650 até 4.000 de custo e R$850 acima, em ,90', () => {
-  assert.equal(calcPrecos(4000, 'iPhone', 'iPhone 16 Pro').preco_pix, 4650.9);
+test('celular: Pix R$700 (07/12) até 4.000 de custo e R$850 acima, em ,90', () => {
+  assert.equal(calcPrecos(4000, 'iPhone', 'iPhone 16 Pro').preco_pix, 4700.9);
   assert.equal(calcPrecos(4001, 'iPhone', 'iPhone 16 Pro').preco_pix, 4851.9);
-  assert.equal(calcPrecos(1540, 'Xiaomi', 'Note15 5G 8/256').preco_pix, 2190.9);
+  assert.equal(calcPrecos(1540, 'Xiaomi', 'Note15 5G 8/256').preco_pix, 2240.9);
 });
 
 test('na categoria Xiaomi, Redmi Pad, Buds e robô contam como não-celular; só Buds é acessório', () => {
@@ -66,7 +66,7 @@ test('reprecificar passa todo produto visível com custo (celular também, pelo 
   assert.deepEqual(m.map((x) => x.codigo), ['ACS-1', 'IPH-1']);
   assert.equal(cat.produtos[0].preco_pix, 81.9); // 60 × 1,35 = 81
   assert.equal(cat.produtos[0].preco_10x, 8.79); // 60 × 1,46 = 87,60 -> 87,90
-  assert.equal(cat.produtos[1].preco_pix, 2650.9);
+  assert.equal(cat.produtos[1].preco_pix, 2700.9);
   assert.equal(cat.produtos[3].preco_pix, 30);
   assert.deepEqual(reprecificar(cat), []); // segunda passada não muda nada
 });

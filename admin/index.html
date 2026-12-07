@@ -909,7 +909,8 @@ function ensureDraft(codigo) {
 // Fórmula fechada com o Stefano em 31/08/2026: margem fixa em R$ (não mais
 // percentual), e o Pix é a base — cartão e link são a base com sobretaxa da
 // maquininha/gateway embutida, mostrados no catálogo como desconto sobre o Pix.
-const MARGEM_ATE_4K = 650;
+const MARGEM_ATE_4K = 700; // 07/12: Pix R$700; crédito segue sobre R$650 (ver scripts/precos.mjs)
+const MARGEM_CREDITO_ATE_4K = 650;
 const MARGEM_ACIMA_4K = 850;
 const LIMITE_MARGEM = 4000; // baseado no custo do fornecedor
 const TAXA_CARTAO = 0.11;   // cartão presencial, até 10x
@@ -929,8 +930,9 @@ function calcPrecos(custo, categoria) {
     margem = custo <= LIMITE_MARGEM ? MARGEM_ATE_4K : MARGEM_ACIMA_4K;
   }
   const pix = Math.round((custo + margem) * 100) / 100;
-  const cartao = Math.round(pix * (1 + TAXA_CARTAO) * 100) / 100;
-  const link = Math.round(pix * (1 + TAXA_LINK) * 100) / 100;
+  const baseCredito = margem === MARGEM_ATE_4K ? custo + MARGEM_CREDITO_ATE_4K : pix;
+  const cartao = Math.round(baseCredito * (1 + TAXA_CARTAO) * 100) / 100;
+  const link = Math.round(baseCredito * (1 + TAXA_LINK) * 100) / 100;
   const parcel = Math.round((link / PARCELAS) * 100) / 100;
   return {
     preco_venda: cartao,   // campo legado = referência "De:" do cartão presencial

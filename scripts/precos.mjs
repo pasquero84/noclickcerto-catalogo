@@ -17,7 +17,11 @@
 // cima: R$143,00 -> R$143,90; R$1.233,95 -> R$1.234,90. A parcela é o total ÷ 10.
 // ============================================================
 
-const MARGEM_ATE_4K = 650;
+// 07/12/2026 (Stefano): Pix do celular até R$4.000 de custo sobe pra R$700;
+// o crédito (cartão +11% e link +17%) continua calculado sobre a margem
+// anterior de R$650 ("manter a margem no crédito anterior").
+const MARGEM_ATE_4K = 700;
+const MARGEM_CREDITO_ATE_4K = 650;
 const MARGEM_ACIMA_4K = 850;
 const LIMITE_MARGEM = 4000;
 const TAXA_CARTAO = 0.11;
@@ -71,9 +75,11 @@ export function calcPrecos(custo, categoria, nome = '') {
     };
   }
   const margem = custo <= LIMITE_MARGEM ? MARGEM_ATE_4K : MARGEM_ACIMA_4K;
+  const margemCredito = custo <= LIMITE_MARGEM ? MARGEM_CREDITO_ATE_4K : MARGEM_ACIMA_4K;
   const pix = final90(custo + margem);
-  const cartao = final90(pix * (1 + TAXA_CARTAO));
-  const link = final90(pix * (1 + TAXA_LINK));
+  const baseCredito = final90(custo + margemCredito);
+  const cartao = final90(baseCredito * (1 + TAXA_CARTAO));
+  const link = final90(baseCredito * (1 + TAXA_LINK));
   return {
     preco_venda: cartao,
     preco_pix: pix,
