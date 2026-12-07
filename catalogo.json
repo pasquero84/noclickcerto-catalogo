@@ -2,8 +2,8 @@
   "meta": {
     "sistema": "NoClickCerto",
     "versao": "2.0",
-    "ultima_atualizacao": "2026-11-03",
-    "total_produtos": 286,
+    "ultima_atualizacao": "2026-12-07",
+    "total_produtos": 301,
     "whatsapp": "5512991048039",
     "instagram": "@noclickcerto.oficial",
     "prazo_entrega": "Até 3 dias úteis",
@@ -37,10 +37,10 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 7300,
-      "preco_venda": 9047.9,
-      "preco_pix": 8150.9,
-      "preco_10x": 953.69,
+      "custo": 7600,
+      "preco_venda": 9380.9,
+      "preco_pix": 8450.9,
+      "preco_10x": 988.79,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "bateria": null,
@@ -54,18 +54,15 @@
         "/imagens/fornecedor/iphone-lacrado-easystore.jpg"
       ],
       "foto_url": "/imagens/fornecedor/iphone-lacrado-easystore.jpg",
-      "preco_cartao": 9047.9,
-      "preco_link": 9536.9,
+      "preco_cartao": 9380.9,
+      "preco_link": 9887.9,
       "cores": [
-        "Azul",
-        "Branco",
-        "Laranja",
-        "Silver"
+        "Laranja"
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 7300,
-          "data": "2026-11-03"
+          "custo": 7600,
+          "data": "2026-12-07"
         },
         "FOR002": {
           "custo": 7299,
@@ -80,22 +77,19 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 7300,
-      "preco_venda": 9047.9,
-      "preco_pix": 8150.9,
-      "preco_10x": 953.69,
+      "custo": 7600,
+      "preco_venda": 9380.9,
+      "preco_pix": 8450.9,
+      "preco_10x": 988.79,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 9047.9,
-      "preco_link": 9536.9,
+      "preco_cartao": 9380.9,
+      "preco_link": 9887.9,
       "cores": [
-        "Azul",
-        "Branco",
-        "Laranja",
-        "Silver"
+        "Laranja"
       ],
       "descricao": "Tela de 6,9\" · 256 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector USB-C\nTela ProMotion com taxa de atualização adaptativa e ilha dinâmica\nVersão japonesa. A garantia da Apple é global.\nAparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/fornecedor/iphone-lacrado-easystore.jpg",
@@ -104,8 +98,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 7300,
-          "data": "2026-11-03"
+          "custo": 7600,
+          "data": "2026-12-07"
         },
         "FOR002": {
           "custo": 7299,
@@ -120,22 +114,19 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 7300,
-      "preco_venda": 9047.9,
-      "preco_pix": 8150.9,
-      "preco_10x": 953.69,
+      "custo": 7600,
+      "preco_venda": 9380.9,
+      "preco_pix": 8450.9,
+      "preco_10x": 988.79,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 9047.9,
-      "preco_link": 9536.9,
+      "preco_cartao": 9380.9,
+      "preco_link": 9887.9,
       "cores": [
-        "Azul",
-        "Branco",
-        "Laranja",
-        "Silver"
+        "Laranja"
       ],
       "descricao": "Tela de 6,9\" · 256 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector USB-C\nTela ProMotion com taxa de atualização adaptativa e ilha dinâmica\nVersão LL/A (modelo americano). A garantia da Apple é global.\nAparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/fornecedor/iphone-lacrado-easystore.jpg",
@@ -144,8 +135,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 7300,
-          "data": "2026-11-03"
+          "custo": 7600,
+          "data": "2026-12-07"
         },
         "FOR002": {
           "custo": 7299,
@@ -495,17 +486,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 4650,
-      "preco_venda": 6106.9,
-      "preco_pix": 5500.9,
-      "preco_10x": 643.69,
+      "custo": 4950,
+      "preco_venda": 6439.9,
+      "preco_pix": 5800.9,
+      "preco_10x": 678.79,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "bateria": "90%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 6106.9,
-      "preco_link": 6436.9,
+      "preco_cartao": 6439.9,
+      "preco_link": 6787.9,
       "cores": [
         "Desert",
         "Preto"
@@ -521,8 +512,8 @@
           "data": "2026-10-19"
         },
         "FOR001": {
-          "custo": 4650,
-          "data": "2026-11-03"
+          "custo": 4950,
+          "data": "2026-12-07"
         }
       }
     },
@@ -533,17 +524,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 3750,
-      "preco_venda": 4885.9,
-      "preco_pix": 4400.9,
-      "preco_10x": 514.99,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 3990,
+      "preco_venda": 5151.9,
+      "preco_pix": 4690.9,
+      "preco_10x": 542.99,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "90%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 4885.9,
-      "preco_link": 5149.9,
+      "preco_cartao": 5151.9,
+      "preco_link": 5429.9,
       "cores": [
         "Desert",
         "Natural",
@@ -556,8 +547,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 3750,
-          "data": "2026-11-03"
+          "custo": 3990,
+          "data": "2026-12-07"
         }
       }
     },
@@ -618,10 +609,10 @@
       "fornecedor": "FOR001",
       "custo": 3350,
       "preco_venda": 4441.9,
-      "preco_pix": 4000.9,
+      "preco_pix": 4050.9,
       "preco_10x": 468.19,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "90%+",
       "origem": "USA",
       "garantia": "3 meses",
@@ -642,7 +633,7 @@
         },
         "FOR001": {
           "custo": 3350,
-          "data": "2026-11-03"
+          "data": "2026-12-07"
         }
       }
     },
@@ -653,22 +644,28 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 4200,
-      "preco_venda": 5606.9,
-      "preco_pix": 5050.9,
-      "preco_10x": 590.99,
+      "custo": 4250,
+      "preco_venda": 5662.9,
+      "preco_pix": 5100.9,
+      "preco_10x": 596.89,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "bateria": "85%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 5606.9,
-      "preco_link": 5909.9,
+      "preco_cartao": 5662.9,
+      "preco_link": 5968.9,
       "descricao": "Tela de 6,7\" · 512 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector USB-C\nEstrutura em titânio, tela ProMotion, ilha dinâmica e Botão de Ação\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 85%+.\nGarantia de 6 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-15-pro-max-preto.jpg",
       "fotos": [
         "/imagens/produtos/iphone-iphone-15-pro-max.jpg"
-      ]
+      ],
+      "cotacoes": {
+        "FOR001": {
+          "custo": 4250,
+          "data": "2026-12-07"
+        }
+      }
     },
     {
       "codigo": "IPH-0023",
@@ -677,17 +674,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 3750,
-      "preco_venda": 4885.9,
-      "preco_pix": 4400.9,
-      "preco_10x": 514.99,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 3850,
+      "preco_venda": 4996.9,
+      "preco_pix": 4550.9,
+      "preco_10x": 526.69,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "85%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 4885.9,
-      "preco_link": 5149.9,
+      "preco_cartao": 4996.9,
+      "preco_link": 5266.9,
       "descricao": "Tela de 6,7\" · 256 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector USB-C\nEstrutura em titânio, tela ProMotion, ilha dinâmica e Botão de Ação\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 85%+.\nGarantia de 6 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-15-pro-max-preto.jpg",
       "fotos": [
@@ -700,8 +697,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 3750,
-          "data": "2026-11-03"
+          "custo": 3850,
+          "data": "2026-12-07"
         }
       }
     },
@@ -712,17 +709,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 3750,
-      "preco_venda": 4885.9,
-      "preco_pix": 4400.9,
-      "preco_10x": 514.99,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 3850,
+      "preco_venda": 4996.9,
+      "preco_pix": 4550.9,
+      "preco_10x": 526.69,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "85%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 4885.9,
-      "preco_link": 5149.9,
+      "preco_cartao": 4996.9,
+      "preco_link": 5266.9,
       "descricao": "Tela de 6,7\" · 256 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector USB-C\nEstrutura em titânio, tela ProMotion, ilha dinâmica e Botão de Ação\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 85%+.\nGarantia de 6 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-15-pro-max-azul.jpg",
       "fotos": [
@@ -735,8 +732,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 3750,
-          "data": "2026-11-03"
+          "custo": 3850,
+          "data": "2026-12-07"
         }
       }
     },
@@ -771,17 +768,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 3300,
-      "preco_venda": 4385.9,
-      "preco_pix": 3950.9,
-      "preco_10x": 462.29,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 3000,
+      "preco_venda": 4052.9,
+      "preco_pix": 3700.9,
+      "preco_10x": 427.19,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "84%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 4385.9,
-      "preco_link": 4622.9,
+      "preco_cartao": 4052.9,
+      "preco_link": 4271.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector USB-C\nEstrutura em titânio, tela ProMotion, ilha dinâmica e Botão de Ação\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 84%+.\nGarantia de 6 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-15-pro-azul.jpg",
       "fotos": [
@@ -793,8 +790,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 3300,
-          "data": "2026-11-03"
+          "custo": 3000,
+          "data": "2026-12-07"
         }
       }
     },
@@ -805,17 +802,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 3300,
-      "preco_venda": 4385.9,
-      "preco_pix": 3950.9,
-      "preco_10x": 462.29,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 3000,
+      "preco_venda": 4052.9,
+      "preco_pix": 3700.9,
+      "preco_10x": 427.19,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "84%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 4385.9,
-      "preco_link": 4622.9,
+      "preco_cartao": 4052.9,
+      "preco_link": 4271.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector USB-C\nEstrutura em titânio, tela ProMotion, ilha dinâmica e Botão de Ação\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 84%+.\nGarantia de 6 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-15-pro-branco.jpg",
       "fotos": [
@@ -827,8 +824,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 3300,
-          "data": "2026-11-03"
+          "custo": 3000,
+          "data": "2026-12-07"
         }
       }
     },
@@ -839,24 +836,26 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2475,
-      "preco_venda": 3469.9,
-      "preco_pix": 3125.9,
-      "preco_10x": 365.79,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2650,
+      "preco_venda": 3664.9,
+      "preco_pix": 3350.9,
+      "preco_10x": 386.29,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "88%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 3469.9,
-      "preco_link": 3657.9,
+      "preco_cartao": 3664.9,
+      "preco_link": 3862.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 2 câmeras traseiras (principal e ultra-angular) · Conector USB-C\nIlha dinâmica\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 88%+.\nGarantia de 6 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-15-preto.jpg",
       "fotos": [
         "/imagens/produtos/iphone-iphone-15.jpg"
       ],
       "cores": [
-        "Preto"
+        "Azul",
+        "Preto",
+        "Rosa"
       ],
       "cotacoes": {
         "FOR002": {
@@ -864,8 +863,8 @@
           "data": "2026-10-22"
         },
         "FOR001": {
-          "custo": 2475,
-          "data": "2026-11-03"
+          "custo": 2650,
+          "data": "2026-12-07"
         }
       }
     },
@@ -876,24 +875,26 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2475,
-      "preco_venda": 3469.9,
-      "preco_pix": 3125.9,
-      "preco_10x": 365.79,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2650,
+      "preco_venda": 3664.9,
+      "preco_pix": 3350.9,
+      "preco_10x": 386.29,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "88%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 3469.9,
-      "preco_link": 3657.9,
+      "preco_cartao": 3664.9,
+      "preco_link": 3862.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 2 câmeras traseiras (principal e ultra-angular) · Conector USB-C\nIlha dinâmica\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 88%+.\nGarantia de 6 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-15-azul.jpg",
       "fotos": [
         "/imagens/produtos/iphone-iphone-15.jpg"
       ],
       "cores": [
-        "Preto"
+        "Azul",
+        "Preto",
+        "Rosa"
       ],
       "cotacoes": {
         "FOR002": {
@@ -901,8 +902,8 @@
           "data": "2026-10-22"
         },
         "FOR001": {
-          "custo": 2475,
-          "data": "2026-11-03"
+          "custo": 2650,
+          "data": "2026-12-07"
         }
       }
     },
@@ -913,17 +914,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2990,
-      "preco_venda": 4041.9,
-      "preco_pix": 3640.9,
-      "preco_10x": 425.99,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 3050,
+      "preco_venda": 4108.9,
+      "preco_pix": 3750.9,
+      "preco_10x": 433.09,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "89%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 4041.9,
-      "preco_link": 4259.9,
+      "preco_cartao": 4108.9,
+      "preco_link": 4330.9,
       "descricao": "Tela de 6,7\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector Lightning\nTela ProMotion e ilha dinâmica\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 89%+.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-14-pro-max-roxo.jpg",
       "fotos": [
@@ -935,8 +936,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 2990,
-          "data": "2026-11-03"
+          "custo": 3050,
+          "data": "2026-12-07"
         }
       }
     },
@@ -947,17 +948,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2480,
-      "preco_venda": 3475.9,
-      "preco_pix": 3130.9,
-      "preco_10x": 366.39,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2650,
+      "preco_venda": 3664.9,
+      "preco_pix": 3350.9,
+      "preco_10x": 386.29,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "85%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 3475.9,
-      "preco_link": 3663.9,
+      "preco_cartao": 3664.9,
+      "preco_link": 3862.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector Lightning\nTela ProMotion e ilha dinâmica\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 85%+.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-14-pro-preto.jpg",
       "fotos": [
@@ -972,8 +973,8 @@
           "data": "2026-10-19"
         },
         "FOR001": {
-          "custo": 2480,
-          "data": "2026-11-03"
+          "custo": 2650,
+          "data": "2026-12-07"
         }
       }
     },
@@ -984,17 +985,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1800,
-      "preco_venda": 2720.9,
-      "preco_pix": 2450.9,
-      "preco_10x": 286.79,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1950,
+      "preco_venda": 2887.9,
+      "preco_pix": 2650.9,
+      "preco_10x": 304.39,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "83%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 2720.9,
-      "preco_link": 2867.9,
+      "preco_cartao": 2887.9,
+      "preco_link": 3043.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 2 câmeras traseiras (principal e ultra-angular) · Conector Lightning\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 83%+.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-14-azul.jpg",
       "fotos": [
@@ -1008,8 +1009,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1800,
-          "data": "2026-11-03"
+          "custo": 1950,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1020,17 +1021,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1800,
-      "preco_venda": 2720.9,
-      "preco_pix": 2450.9,
-      "preco_10x": 286.79,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1950,
+      "preco_venda": 2887.9,
+      "preco_pix": 2650.9,
+      "preco_10x": 304.39,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "83%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 2720.9,
-      "preco_link": 2867.9,
+      "preco_cartao": 2887.9,
+      "preco_link": 3043.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 2 câmeras traseiras (principal e ultra-angular) · Conector Lightning\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 83%+.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-14-preto.jpg",
       "fotos": [
@@ -1044,8 +1045,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1800,
-          "data": "2026-11-03"
+          "custo": 1950,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1056,17 +1057,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1800,
-      "preco_venda": 2720.9,
-      "preco_pix": 2450.9,
-      "preco_10x": 286.79,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1950,
+      "preco_venda": 2887.9,
+      "preco_pix": 2650.9,
+      "preco_10x": 304.39,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "83%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 2720.9,
-      "preco_link": 2867.9,
+      "preco_cartao": 2887.9,
+      "preco_link": 3043.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 2 câmeras traseiras (principal e ultra-angular) · Conector Lightning\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 83%+.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-14-roxo.jpg",
       "fotos": [
@@ -1080,8 +1081,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1800,
-          "data": "2026-11-03"
+          "custo": 1950,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1092,17 +1093,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1800,
-      "preco_venda": 2720.9,
-      "preco_pix": 2450.9,
-      "preco_10x": 286.79,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1950,
+      "preco_venda": 2887.9,
+      "preco_pix": 2650.9,
+      "preco_10x": 304.39,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "83%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 2720.9,
-      "preco_link": 2867.9,
+      "preco_cartao": 2887.9,
+      "preco_link": 3043.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 2 câmeras traseiras (principal e ultra-angular) · Conector Lightning\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 83%+.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-14-branco.jpg",
       "fotos": [
@@ -1116,8 +1117,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1800,
-          "data": "2026-11-03"
+          "custo": 1950,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1128,17 +1129,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2590,
-      "preco_venda": 3597.9,
-      "preco_pix": 3240.9,
-      "preco_10x": 379.19,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2400,
+      "preco_venda": 3386.9,
+      "preco_pix": 3100.9,
+      "preco_10x": 356.99,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "85%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 3597.9,
-      "preco_link": 3791.9,
+      "preco_cartao": 3386.9,
+      "preco_link": 3569.9,
       "descricao": "Tela de 6,7\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector Lightning\nTela ProMotion\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 85%+.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-13-pro-max-branco.jpg",
       "fotos": [
@@ -1150,8 +1151,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 2590,
-          "data": "2026-11-03"
+          "custo": 2400,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1162,17 +1163,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2590,
-      "preco_venda": 3597.9,
-      "preco_pix": 3240.9,
-      "preco_10x": 379.19,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2400,
+      "preco_venda": 3386.9,
+      "preco_pix": 3100.9,
+      "preco_10x": 356.99,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "85%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 3597.9,
-      "preco_link": 3791.9,
+      "preco_cartao": 3386.9,
+      "preco_link": 3569.9,
       "descricao": "Tela de 6,7\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector Lightning\nTela ProMotion\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 85%+.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-13-pro-max-azul.jpg",
       "fotos": [
@@ -1184,8 +1185,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 2590,
-          "data": "2026-11-03"
+          "custo": 2400,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1292,17 +1293,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2250,
-      "preco_venda": 3220.9,
-      "preco_pix": 2900.9,
-      "preco_10x": 339.49,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2050,
+      "preco_venda": 2998.9,
+      "preco_pix": 2750.9,
+      "preco_10x": 316.09,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "84%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 3220.9,
-      "preco_link": 3394.9,
+      "preco_cartao": 2998.9,
+      "preco_link": 3160.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector Lightning\nTela ProMotion\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 84%+.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-13-pro-preto.jpg",
       "fotos": [
@@ -1318,8 +1319,8 @@
           "data": "2026-10-19"
         },
         "FOR001": {
-          "custo": 2250,
-          "data": "2026-11-03"
+          "custo": 2050,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1330,17 +1331,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2250,
-      "preco_venda": 3220.9,
-      "preco_pix": 2900.9,
-      "preco_10x": 339.49,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2050,
+      "preco_venda": 2998.9,
+      "preco_pix": 2750.9,
+      "preco_10x": 316.09,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "84%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 3220.9,
-      "preco_link": 3394.9,
+      "preco_cartao": 2998.9,
+      "preco_link": 3160.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector Lightning\nTela ProMotion\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 84%+.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-13-pro-azul.jpg",
       "fotos": [
@@ -1356,8 +1357,8 @@
           "data": "2026-10-19"
         },
         "FOR001": {
-          "custo": 2250,
-          "data": "2026-11-03"
+          "custo": 2050,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1368,17 +1369,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1800,
-      "preco_venda": 2720.9,
-      "preco_pix": 2450.9,
-      "preco_10x": 286.79,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1950,
+      "preco_venda": 2887.9,
+      "preco_pix": 2650.9,
+      "preco_10x": 304.39,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "84%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 2720.9,
-      "preco_link": 2867.9,
+      "preco_cartao": 2887.9,
+      "preco_link": 3043.9,
       "descricao": "Tela de 6,1\" · 256 GB de armazenamento · 2 câmeras traseiras (principal e ultra-angular) · Conector Lightning\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 84%.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-13-preto.jpg",
       "fotos": [
@@ -1392,8 +1393,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1800,
-          "data": "2026-11-03"
+          "custo": 1950,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1404,17 +1405,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1640,
-      "preco_venda": 2542.9,
-      "preco_pix": 2290.9,
-      "preco_10x": 268.09,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1550,
+      "preco_venda": 2443.9,
+      "preco_pix": 2250.9,
+      "preco_10x": 257.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "84%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 2542.9,
-      "preco_link": 2680.9,
+      "preco_cartao": 2443.9,
+      "preco_link": 2575.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 2 câmeras traseiras (principal e ultra-angular) · Conector Lightning\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 84%.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-13-branco.jpg",
       "fotos": [
@@ -1428,8 +1429,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1640,
-          "data": "2026-11-03"
+          "custo": 1550,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1440,17 +1441,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1640,
-      "preco_venda": 2542.9,
-      "preco_pix": 2290.9,
-      "preco_10x": 268.09,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1550,
+      "preco_venda": 2443.9,
+      "preco_pix": 2250.9,
+      "preco_10x": 257.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "84%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 2542.9,
-      "preco_link": 2680.9,
+      "preco_cartao": 2443.9,
+      "preco_link": 2575.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 2 câmeras traseiras (principal e ultra-angular) · Conector Lightning\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 84%.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-13-rosa.jpg",
       "fotos": [
@@ -1464,8 +1465,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1640,
-          "data": "2026-11-03"
+          "custo": 1550,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1476,17 +1477,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1640,
-      "preco_venda": 2542.9,
-      "preco_pix": 2290.9,
-      "preco_10x": 268.09,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1550,
+      "preco_venda": 2443.9,
+      "preco_pix": 2250.9,
+      "preco_10x": 257.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "84%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 2542.9,
-      "preco_link": 2680.9,
+      "preco_cartao": 2443.9,
+      "preco_link": 2575.9,
       "descricao": "Tela de 6,1\" · 128 GB de armazenamento · 2 câmeras traseiras (principal e ultra-angular) · Conector Lightning\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 84%.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-13-preto.jpg",
       "fotos": [
@@ -1500,8 +1501,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1640,
-          "data": "2026-11-03"
+          "custo": 1550,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1511,18 +1512,18 @@
       "categoria": "iPhone",
       "condicao": "Seminovo",
       "status": "Disponível",
-      "fornecedor": "FOR002",
-      "custo": 1900,
-      "preco_venda": 2831.9,
-      "preco_pix": 2550.9,
-      "preco_10x": 298.49,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
-      "bateria": "100%",
+      "fornecedor": "FOR001",
+      "custo": 2050,
+      "preco_venda": 2998.9,
+      "preco_pix": 2750.9,
+      "preco_10x": 316.09,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "bateria": "85%+",
       "origem": "UAE",
       "garantia": "3 meses",
-      "preco_cartao": 2831.9,
-      "preco_link": 2984.9,
+      "preco_cartao": 2998.9,
+      "preco_link": 3160.9,
       "descricao": "Tela de 6,7\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector Lightning\nSensor LiDAR\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 100%.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-12-pro-max-branco.jpg",
       "fotos": [
@@ -1536,6 +1537,10 @@
         "FOR002": {
           "custo": 1900,
           "data": "2026-10-19"
+        },
+        "FOR001": {
+          "custo": 2050,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1545,18 +1550,18 @@
       "categoria": "iPhone",
       "condicao": "Seminovo",
       "status": "Disponível",
-      "fornecedor": "FOR002",
-      "custo": 1900,
-      "preco_venda": 2831.9,
-      "preco_pix": 2550.9,
-      "preco_10x": 298.49,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
-      "bateria": "100%",
+      "fornecedor": "FOR001",
+      "custo": 2050,
+      "preco_venda": 2998.9,
+      "preco_pix": 2750.9,
+      "preco_10x": 316.09,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "bateria": "85%+",
       "origem": "UAE",
       "garantia": "3 meses",
-      "preco_cartao": 2831.9,
-      "preco_link": 2984.9,
+      "preco_cartao": 2998.9,
+      "preco_link": 3160.9,
       "descricao": "Tela de 6,7\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector Lightning\nSensor LiDAR\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 100%.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-12-pro-max-azul.jpg",
       "fotos": [
@@ -1570,6 +1575,10 @@
         "FOR002": {
           "custo": 1900,
           "data": "2026-10-19"
+        },
+        "FOR001": {
+          "custo": 2050,
+          "data": "2026-12-07"
         }
       }
     },
@@ -1579,18 +1588,18 @@
       "categoria": "iPhone",
       "condicao": "Seminovo",
       "status": "Disponível",
-      "fornecedor": "FOR002",
-      "custo": 1900,
-      "preco_venda": 2831.9,
-      "preco_pix": 2550.9,
-      "preco_10x": 298.49,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
-      "bateria": "100%",
+      "fornecedor": "FOR001",
+      "custo": 2050,
+      "preco_venda": 2998.9,
+      "preco_pix": 2750.9,
+      "preco_10x": 316.09,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "bateria": "85%+",
       "origem": "UAE",
       "garantia": "3 meses",
-      "preco_cartao": 2831.9,
-      "preco_link": 2984.9,
+      "preco_cartao": 2998.9,
+      "preco_link": 3160.9,
       "descricao": "Tela de 6,7\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector Lightning\nSensor LiDAR\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 100%.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-12-pro-max-preto.jpg",
       "fotos": [
@@ -1604,6 +1613,10 @@
         "FOR002": {
           "custo": 1900,
           "data": "2026-10-19"
+        },
+        "FOR001": {
+          "custo": 2050,
+          "data": "2026-12-07"
         }
       }
     },
@@ -2055,17 +2068,17 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2590,
-      "preco_venda": 3597.9,
-      "preco_pix": 3240.9,
-      "preco_10x": 379.19,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2400,
+      "preco_venda": 3386.9,
+      "preco_pix": 3100.9,
+      "preco_10x": 356.99,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "85%+",
       "origem": "USA",
       "garantia": "3 meses",
-      "preco_cartao": 3597.9,
-      "preco_link": 3791.9,
+      "preco_cartao": 3386.9,
+      "preco_link": 3569.9,
       "descricao": "Tela de 6,7\" · 128 GB de armazenamento · 3 câmeras traseiras (principal, ultra-angular e teleobjetiva) · Conector Lightning\nTela ProMotion\nAparelho seminovo, testado antes de sair daqui, com saúde de bateria 85%+.\nGarantia de 3 meses.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/iphone-iphone-13-pro-max-verde.jpg",
       "fotos": [
@@ -2077,8 +2090,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 2590,
-          "data": "2026-11-03"
+          "custo": 2400,
+          "data": "2026-12-07"
         }
       }
     },
@@ -2774,7 +2787,7 @@
       "nome": "Buds 5 Pro",
       "categoria": "Fone",
       "condicao": "Lacrado",
-      "status": "Consultar Disponibilidade",
+      "status": "Disponível",
       "fornecedor": "FOR001",
       "custo": 400,
       "preco_venda": 584.9,
@@ -2795,7 +2808,7 @@
       "cotacoes": {
         "FOR001": {
           "custo": 400,
-          "data": "2026-11-03"
+          "data": "2026-12-07"
         }
       },
       "auditoria_bloqueio": {
@@ -3044,24 +3057,30 @@
       "nome": "Redmi A7 Pro 4/128 Preto",
       "categoria": "Xiaomi",
       "condicao": "Lacrado",
-      "status": "Consultar Disponibilidade",
+      "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 670,
-      "preco_venda": 1466.9,
-      "preco_pix": 1320.9,
-      "preco_10x": 154.59,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 820,
+      "preco_venda": 1632.9,
+      "preco_pix": 1520.9,
+      "preco_10x": 172.19,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 1466.9,
-      "preco_link": 1545.9,
+      "preco_cartao": 1632.9,
+      "preco_link": 1721.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-redmi-a7-pro.jpg",
       "fotos": [
         "/imagens/produtos/xiaomi-redmi-a7-pro.jpg"
-      ]
+      ],
+      "cotacoes": {
+        "FOR001": {
+          "custo": 820,
+          "data": "2026-12-07"
+        }
+      }
     },
     {
       "codigo": "XMI-0007",
@@ -3070,22 +3089,28 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 670,
-      "preco_venda": 1466.9,
-      "preco_pix": 1320.9,
-      "preco_10x": 154.59,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 820,
+      "preco_venda": 1632.9,
+      "preco_pix": 1520.9,
+      "preco_10x": 172.19,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 1466.9,
-      "preco_link": 1545.9,
+      "preco_cartao": 1632.9,
+      "preco_link": 1721.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-redmi-a7-pro.jpg",
       "fotos": [
         "/imagens/produtos/xiaomi-redmi-a7-pro.jpg"
-      ]
+      ],
+      "cotacoes": {
+        "FOR001": {
+          "custo": 820,
+          "data": "2026-12-07"
+        }
+      }
     },
     {
       "codigo": "XMI-0008",
@@ -3214,17 +3239,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 980,
-      "preco_venda": 1810.9,
-      "preco_pix": 1630.9,
-      "preco_10x": 190.89,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1080,
+      "preco_venda": 1921.9,
+      "preco_pix": 1780.9,
+      "preco_10x": 202.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 1810.9,
-      "preco_link": 1908.9,
+      "preco_cartao": 1921.9,
+      "preco_link": 2025.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-redmi-15c.jpg",
       "fotos": [
@@ -3232,8 +3257,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 980,
-          "data": "2026-11-03"
+          "custo": 1080,
+          "data": "2026-12-07"
         }
       }
     },
@@ -3244,17 +3269,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 980,
-      "preco_venda": 1810.9,
-      "preco_pix": 1630.9,
-      "preco_10x": 190.89,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1080,
+      "preco_venda": 1921.9,
+      "preco_pix": 1780.9,
+      "preco_10x": 202.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 1810.9,
-      "preco_link": 1908.9,
+      "preco_cartao": 1921.9,
+      "preco_link": 2025.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-redmi-15c.jpg",
       "fotos": [
@@ -3262,8 +3287,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 980,
-          "data": "2026-11-03"
+          "custo": 1080,
+          "data": "2026-12-07"
         }
       }
     },
@@ -3274,17 +3299,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 980,
-      "preco_venda": 1810.9,
-      "preco_pix": 1630.9,
-      "preco_10x": 190.89,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1080,
+      "preco_venda": 1921.9,
+      "preco_pix": 1780.9,
+      "preco_10x": 202.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 1810.9,
-      "preco_link": 1908.9,
+      "preco_cartao": 1921.9,
+      "preco_link": 2025.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-redmi-15c.jpg",
       "fotos": [
@@ -3292,8 +3317,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 980,
-          "data": "2026-11-03"
+          "custo": 1080,
+          "data": "2026-12-07"
         }
       }
     },
@@ -3568,17 +3593,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1235,
-      "preco_venda": 2093.9,
-      "preco_pix": 1885.9,
-      "preco_10x": 220.69,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1440,
+      "preco_venda": 2320.9,
+      "preco_pix": 2140.9,
+      "preco_10x": 244.69,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 2093.9,
-      "preco_link": 2206.9,
+      "preco_cartao": 2320.9,
+      "preco_link": 2446.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-redmi-note-15-4g.jpg",
       "fotos": [
@@ -3586,8 +3611,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1235,
-          "data": "2026-10-23"
+          "custo": 1440,
+          "data": "2026-12-07"
         }
       }
     },
@@ -3598,17 +3623,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1235,
-      "preco_venda": 2093.9,
-      "preco_pix": 1885.9,
-      "preco_10x": 220.69,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1440,
+      "preco_venda": 2320.9,
+      "preco_pix": 2140.9,
+      "preco_10x": 244.69,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 2093.9,
-      "preco_link": 2206.9,
+      "preco_cartao": 2320.9,
+      "preco_link": 2446.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-redmi-note-15-4g.jpg",
       "fotos": [
@@ -3616,8 +3641,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1235,
-          "data": "2026-10-23"
+          "custo": 1440,
+          "data": "2026-12-07"
         }
       }
     },
@@ -3676,17 +3701,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1850,
-      "preco_venda": 2776.9,
-      "preco_pix": 2500.9,
-      "preco_10x": 292.69,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1995,
+      "preco_venda": 2937.9,
+      "preco_pix": 2695.9,
+      "preco_10x": 309.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 2776.9,
-      "preco_link": 2926.9,
+      "preco_cartao": 2937.9,
+      "preco_link": 3095.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-redmi-note-15-pro-5g.jpg",
       "fotos": [
@@ -3694,8 +3719,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1850,
-          "data": "2026-11-03"
+          "custo": 1995,
+          "data": "2026-12-07"
         }
       }
     },
@@ -3706,17 +3731,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1850,
-      "preco_venda": 2776.9,
-      "preco_pix": 2500.9,
-      "preco_10x": 292.69,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1995,
+      "preco_venda": 2937.9,
+      "preco_pix": 2695.9,
+      "preco_10x": 309.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 2776.9,
-      "preco_link": 2926.9,
+      "preco_cartao": 2937.9,
+      "preco_link": 3095.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-redmi-note-15-pro-5g.jpg",
       "fotos": [
@@ -3724,8 +3749,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 1850,
-          "data": "2026-11-03"
+          "custo": 1995,
+          "data": "2026-12-07"
         }
       }
     },
@@ -3826,17 +3851,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 995,
-      "preco_venda": 1827.9,
-      "preco_pix": 1645.9,
-      "preco_10x": 192.59,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1150,
+      "preco_venda": 1999.9,
+      "preco_pix": 1850.9,
+      "preco_10x": 210.79,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 1827.9,
-      "preco_link": 1925.9,
+      "preco_cartao": 1999.9,
+      "preco_link": 2107.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-poco-c85.jpg",
       "fotos": [
@@ -3844,8 +3869,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 995,
-          "data": "2026-10-29"
+          "custo": 1150,
+          "data": "2026-12-07"
         }
       }
     },
@@ -3856,17 +3881,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 995,
-      "preco_venda": 1827.9,
-      "preco_pix": 1645.9,
-      "preco_10x": 192.59,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1150,
+      "preco_venda": 1999.9,
+      "preco_pix": 1850.9,
+      "preco_10x": 210.79,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 1827.9,
-      "preco_link": 1925.9,
+      "preco_cartao": 1999.9,
+      "preco_link": 2107.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-poco-c85.jpg",
       "fotos": [
@@ -3874,8 +3899,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 995,
-          "data": "2026-10-29"
+          "custo": 1150,
+          "data": "2026-12-07"
         }
       }
     },
@@ -3940,22 +3965,28 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 600,
-      "preco_venda": 1388.9,
-      "preco_pix": 1250.9,
-      "preco_10x": 146.39,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 710,
+      "preco_venda": 1510.9,
+      "preco_pix": 1410.9,
+      "preco_10x": 159.29,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 1388.9,
-      "preco_link": 1463.9,
+      "preco_cartao": 1510.9,
+      "preco_link": 1592.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-poco-c71.jpg",
       "fotos": [
         "/imagens/produtos/xiaomi-poco-c71.jpg"
-      ]
+      ],
+      "cotacoes": {
+        "FOR001": {
+          "custo": 710,
+          "data": "2026-12-07"
+        }
+      }
     },
     {
       "codigo": "XMI-0039",
@@ -3964,22 +3995,28 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 600,
-      "preco_venda": 1388.9,
-      "preco_pix": 1250.9,
-      "preco_10x": 146.39,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 710,
+      "preco_venda": 1510.9,
+      "preco_pix": 1410.9,
+      "preco_10x": 159.29,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 1388.9,
-      "preco_link": 1463.9,
+      "preco_cartao": 1510.9,
+      "preco_link": 1592.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-poco-c71.jpg",
       "fotos": [
         "/imagens/produtos/xiaomi-poco-c71.jpg"
-      ]
+      ],
+      "cotacoes": {
+        "FOR001": {
+          "custo": 710,
+          "data": "2026-12-07"
+        }
+      }
     },
     {
       "codigo": "XMI-0040",
@@ -3988,22 +4025,28 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 510,
-      "preco_venda": 1288.9,
-      "preco_pix": 1160.9,
-      "preco_10x": 135.89,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 800,
+      "preco_venda": 1610.9,
+      "preco_pix": 1500.9,
+      "preco_10x": 169.79,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 1288.9,
-      "preco_link": 1358.9,
+      "preco_cartao": 1610.9,
+      "preco_link": 1697.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-poco-c71.jpg",
       "fotos": [
         "/imagens/produtos/xiaomi-poco-c71.jpg"
-      ]
+      ],
+      "cotacoes": {
+        "FOR001": {
+          "custo": 800,
+          "data": "2026-12-07"
+        }
+      }
     },
     {
       "codigo": "XMI-0041",
@@ -4168,22 +4211,28 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1930,
-      "preco_venda": 2864.9,
-      "preco_pix": 2580.9,
-      "preco_10x": 301.99,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2360,
+      "preco_venda": 3342.9,
+      "preco_pix": 3060.9,
+      "preco_10x": 352.29,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 2864.9,
-      "preco_link": 3019.9,
+      "preco_cartao": 3342.9,
+      "preco_link": 3522.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-poco-x7-pro-5g.jpg",
       "fotos": [
         "/imagens/produtos/xiaomi-poco-x7-pro-5g.jpg"
-      ]
+      ],
+      "cotacoes": {
+        "FOR001": {
+          "custo": 2360,
+          "data": "2026-12-07"
+        }
+      }
     },
     {
       "codigo": "XMI-0048",
@@ -4192,17 +4241,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2290,
-      "preco_venda": 3264.9,
-      "preco_pix": 2940.9,
-      "preco_10x": 344.09,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2540,
+      "preco_venda": 3541.9,
+      "preco_pix": 3240.9,
+      "preco_10x": 373.39,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 3264.9,
-      "preco_link": 3440.9,
+      "preco_cartao": 3541.9,
+      "preco_link": 3733.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-poco-x8-pro-5g.jpg",
       "fotos": [
@@ -4210,8 +4259,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 2290,
-          "data": "2026-11-03"
+          "custo": 2540,
+          "data": "2026-12-07"
         }
       }
     },
@@ -4222,17 +4271,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2290,
-      "preco_venda": 3264.9,
-      "preco_pix": 2940.9,
-      "preco_10x": 344.09,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2540,
+      "preco_venda": 3541.9,
+      "preco_pix": 3240.9,
+      "preco_10x": 373.39,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 3264.9,
-      "preco_link": 3440.9,
+      "preco_cartao": 3541.9,
+      "preco_link": 3733.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-poco-x8-pro-5g.jpg",
       "fotos": [
@@ -4240,8 +4289,8 @@
       ],
       "cotacoes": {
         "FOR001": {
-          "custo": 2290,
-          "data": "2026-11-03"
+          "custo": 2540,
+          "data": "2026-12-07"
         }
       }
     },
@@ -4378,22 +4427,28 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1930,
-      "preco_venda": 2864.9,
-      "preco_pix": 2580.9,
-      "preco_10x": 301.99,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2360,
+      "preco_venda": 3342.9,
+      "preco_pix": 3060.9,
+      "preco_10x": 352.29,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": null,
       "origem": null,
       "garantia": null,
-      "preco_cartao": 2864.9,
-      "preco_link": 3019.9,
+      "preco_cartao": 3342.9,
+      "preco_link": 3522.9,
       "descricao": "Aparelho novo, lacrado de fábrica.\nNota fiscal disponível mediante solicitação, com acréscimo de 8%.\nEntrega grátis em Ubatuba. Pagamento até as 15h, entrega em até 48h úteis.",
       "foto_url": "/imagens/produtos/xiaomi-poco-x7-pro-5g.jpg",
       "fotos": [
         "/imagens/produtos/xiaomi-poco-x7-pro-5g.jpg"
-      ]
+      ],
+      "cotacoes": {
+        "FOR001": {
+          "custo": 2360,
+          "data": "2026-12-07"
+        }
+      }
     },
     {
       "codigo": "RLM-0001",
@@ -5165,21 +5220,17 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 5400,
-      "preco_venda": 6938.9,
-      "preco_pix": 6250.9,
-      "preco_cartao": 6938.9,
-      "preco_link": 7313.9,
-      "preco_10x": 731.39,
+      "custo": 5550,
+      "preco_venda": 7105.9,
+      "preco_pix": 6400.9,
+      "preco_cartao": 7105.9,
+      "preco_link": 7489.9,
+      "preco_10x": 748.99,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "bateria": null,
       "cores": [
-        "Azul",
-        "Branco",
-        "Laranja",
-        "Preto",
-        "Roxo"
+        "Dourado"
       ],
       "origem": null,
       "garantia": null,
@@ -5193,8 +5244,8 @@
       "foto_url": "/imagens/fornecedor/iphone-lacrado-easystore.jpg",
       "cotacoes": {
         "FOR001": {
-          "custo": 5400,
-          "data": "2026-11-03"
+          "custo": 5550,
+          "data": "2026-12-07"
         }
       }
     },
@@ -5980,14 +6031,14 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 3150,
-      "preco_venda": 4219.9,
-      "preco_pix": 3800.9,
-      "preco_cartao": 4219.9,
-      "preco_link": 4447.9,
-      "preco_10x": 444.79,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 3350,
+      "preco_venda": 4441.9,
+      "preco_pix": 4050.9,
+      "preco_cartao": 4441.9,
+      "preco_link": 4681.9,
+      "preco_10x": 468.19,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "89%+",
       "cores": [
         "Dourado",
@@ -6002,8 +6053,8 @@
       "fotos": [],
       "cotacoes": {
         "FOR001": {
-          "custo": 3150,
-          "data": "2026-11-03"
+          "custo": 3350,
+          "data": "2026-12-07"
         }
       }
     },
@@ -6014,14 +6065,14 @@
       "condicao": "Seminovo",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2680,
-      "preco_venda": 3697.9,
-      "preco_pix": 3330.9,
-      "preco_cartao": 3697.9,
-      "preco_link": 3897.9,
-      "preco_10x": 389.79,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2900,
+      "preco_venda": 3941.9,
+      "preco_pix": 3600.9,
+      "preco_cartao": 3941.9,
+      "preco_link": 4154.9,
+      "preco_10x": 415.49,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "bateria": "85%+",
       "cores": [
         "Preto",
@@ -6036,8 +6087,8 @@
       "fotos": [],
       "cotacoes": {
         "FOR001": {
-          "custo": 2680,
-          "data": "2026-11-03"
+          "custo": 2900,
+          "data": "2026-12-07"
         }
       }
     },
@@ -6116,18 +6167,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 8850,
-      "preco_venda": 10768.9,
-      "preco_pix": 9700.9,
-      "preco_cartao": 10768.9,
-      "preco_link": 11350.9,
-      "preco_10x": 1135.09,
+      "custo": 8950,
+      "preco_venda": 10879.9,
+      "preco_pix": 9800.9,
+      "preco_cartao": 10879.9,
+      "preco_link": 11467.9,
+      "preco_10x": 1146.79,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 8850,
-          "data": "2026-11-03"
+          "custo": 8950,
+          "data": "2026-12-07"
         },
         "FOR002": {
           "custo": 8849,
@@ -6136,11 +6187,8 @@
       },
       "bateria": null,
       "cores": [
-        "Bordo",
-        "Bordô",
-        "Glacial",
-        "Preto",
-        "Silver"
+        "Azul",
+        "Burgundy"
       ],
       "origem": null,
       "garantia": null,
@@ -6223,23 +6271,23 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 5100,
-      "preco_venda": 6605.9,
-      "preco_pix": 5950.9,
-      "preco_cartao": 6605.9,
-      "preco_link": 6962.9,
-      "preco_10x": 696.29,
+      "custo": 5300,
+      "preco_venda": 6827.9,
+      "preco_pix": 6150.9,
+      "preco_cartao": 6827.9,
+      "preco_link": 7196.9,
+      "preco_10x": 719.69,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 5100,
-          "data": "2026-10-26"
+          "custo": 5300,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
       "cores": [
-        "Preto"
+        "Branco"
       ],
       "origem": null,
       "garantia": null,
@@ -6287,24 +6335,27 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2900,
-      "preco_venda": 4234.9,
-      "preco_pix": 3915.9,
-      "preco_cartao": 4234.9,
-      "preco_link": 4234.9,
-      "preco_10x": 423.49,
-      "lucro_pix": 1015.9,
-      "lucro_cartao": 1334.9,
+      "custo": 2950,
+      "preco_venda": 4307.9,
+      "preco_pix": 3982.9,
+      "preco_cartao": 4307.9,
+      "preco_link": 4307.9,
+      "preco_10x": 430.79,
+      "lucro_pix": 1032.9,
+      "lucro_cartao": 1357.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 2900,
-          "data": "2026-11-03"
+          "custo": 2950,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
       "cores": [
         "Azul",
-        "Roxo"
+        "Laranja",
+        "Preto",
+        "Roxo",
+        "Starlight"
       ],
       "origem": null,
       "garantia": null,
@@ -6321,18 +6372,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 2600,
-      "preco_venda": 3796.9,
-      "preco_pix": 3510.9,
-      "preco_cartao": 3796.9,
-      "preco_link": 3796.9,
-      "preco_10x": 379.69,
-      "lucro_pix": 910.9,
-      "lucro_cartao": 1196.9,
+      "custo": 2500,
+      "preco_venda": 3650.9,
+      "preco_pix": 3375.9,
+      "preco_cartao": 3650.9,
+      "preco_link": 3650.9,
+      "preco_10x": 365.09,
+      "lucro_pix": 875.9,
+      "lucro_cartao": 1150.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 2600,
-          "data": "2026-11-03"
+          "custo": 2500,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -6487,18 +6538,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 3040,
-      "preco_venda": 4096.9,
-      "preco_pix": 3690.9,
-      "preco_cartao": 4096.9,
-      "preco_link": 4318.9,
-      "preco_10x": 431.89,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 3550,
+      "preco_venda": 4663.9,
+      "preco_pix": 4250.9,
+      "preco_cartao": 4663.9,
+      "preco_link": 4915.9,
+      "preco_10x": 491.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 3040,
-          "data": "2026-11-03"
+          "custo": 3550,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -6642,18 +6693,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1810,
-      "preco_venda": 2731.9,
-      "preco_pix": 2460.9,
-      "preco_cartao": 2731.9,
-      "preco_link": 2879.9,
-      "preco_10x": 287.99,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1840,
+      "preco_venda": 2764.9,
+      "preco_pix": 2540.9,
+      "preco_cartao": 2764.9,
+      "preco_link": 2914.9,
+      "preco_10x": 291.49,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 1810,
-          "data": "2026-11-03"
+          "custo": 1840,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -6673,18 +6724,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1890,
-      "preco_venda": 2820.9,
-      "preco_pix": 2540.9,
-      "preco_cartao": 2820.9,
-      "preco_link": 2972.9,
-      "preco_10x": 297.29,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 2020,
+      "preco_venda": 2964.9,
+      "preco_pix": 2720.9,
+      "preco_cartao": 2964.9,
+      "preco_link": 3125.9,
+      "preco_10x": 312.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 1890,
-          "data": "2026-11-03"
+          "custo": 2020,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -6821,7 +6872,7 @@
       "promocao": false,
       "fotos": [],
       "auditoria_bloqueio": {
-        "em": "2026-11-03",
+        "em": "2026-12-07",
         "motivos": [
           "R$ 1.390 é menos da metade da mediana dos pares (R$ 2.900)"
         ]
@@ -6834,18 +6885,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1240,
-      "preco_venda": 2098.9,
-      "preco_pix": 1890.9,
-      "preco_cartao": 2098.9,
-      "preco_link": 2212.9,
-      "preco_10x": 221.29,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1320,
+      "preco_venda": 2187.9,
+      "preco_pix": 2020.9,
+      "preco_cartao": 2187.9,
+      "preco_link": 2306.9,
+      "preco_10x": 230.69,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 1240,
-          "data": "2026-11-03"
+          "custo": 1320,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -6927,18 +6978,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 960,
-      "preco_venda": 1788.9,
-      "preco_pix": 1610.9,
-      "preco_cartao": 1788.9,
-      "preco_link": 1884.9,
-      "preco_10x": 188.49,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1020,
+      "preco_venda": 1854.9,
+      "preco_pix": 1720.9,
+      "preco_cartao": 1854.9,
+      "preco_link": 1955.9,
+      "preco_10x": 195.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 960,
-          "data": "2026-11-03"
+          "custo": 1020,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -7546,18 +7597,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1320,
-      "preco_venda": 2187.9,
-      "preco_pix": 1970.9,
-      "preco_cartao": 2187.9,
-      "preco_link": 2306.9,
-      "preco_10x": 230.69,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1490,
+      "preco_venda": 2376.9,
+      "preco_pix": 2190.9,
+      "preco_cartao": 2376.9,
+      "preco_link": 2504.9,
+      "preco_10x": 250.49,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 1320,
-          "data": "2026-11-03"
+          "custo": 1490,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -7703,18 +7754,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 840,
-      "preco_venda": 1654.9,
-      "preco_pix": 1490.9,
-      "preco_cartao": 1654.9,
-      "preco_link": 1744.9,
-      "preco_10x": 174.49,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 920,
+      "preco_venda": 1743.9,
+      "preco_pix": 1620.9,
+      "preco_cartao": 1743.9,
+      "preco_link": 1838.9,
+      "preco_10x": 183.89,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 840,
-          "data": "2026-11-03"
+          "custo": 920,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -7734,18 +7785,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 710,
-      "preco_venda": 1510.9,
-      "preco_pix": 1360.9,
-      "preco_cartao": 1510.9,
-      "preco_link": 1592.9,
-      "preco_10x": 159.29,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 850,
+      "preco_venda": 1666.9,
+      "preco_pix": 1550.9,
+      "preco_cartao": 1666.9,
+      "preco_link": 1756.9,
+      "preco_10x": 175.69,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 710,
-          "data": "2026-10-28"
+          "custo": 850,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -7899,23 +7950,29 @@
       "categoria": "Fone",
       "condicao": "Lacrado",
       "status": "Disponível",
-      "fornecedor": "FOR002",
-      "custo": 949,
-      "preco_venda": 1385.9,
-      "preco_pix": 1281.9,
-      "preco_cartao": 1385.9,
-      "preco_link": 1385.9,
-      "preco_10x": 138.59,
-      "lucro_pix": 332.9,
-      "lucro_cartao": 436.9,
+      "fornecedor": "FOR001",
+      "custo": 1050,
+      "preco_venda": 1533.9,
+      "preco_pix": 1417.9,
+      "preco_cartao": 1533.9,
+      "preco_link": 1533.9,
+      "preco_10x": 153.39,
+      "lucro_pix": 367.9,
+      "lucro_cartao": 483.9,
       "cotacoes": {
         "FOR002": {
           "custo": 949,
           "data": "2026-11-03"
+        },
+        "FOR001": {
+          "custo": 1050,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
-      "cores": [],
+      "cores": [
+        "Branco"
+      ],
       "origem": null,
       "garantia": null,
       "descricao": "",
@@ -8358,18 +8415,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR001",
-      "custo": 1300,
-      "preco_venda": 2165.9,
-      "preco_pix": 1950.9,
-      "preco_cartao": 2165.9,
-      "preco_link": 2282.9,
-      "preco_10x": 228.29,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "custo": 1475,
+      "preco_venda": 2359.9,
+      "preco_pix": 2175.9,
+      "preco_cartao": 2359.9,
+      "preco_link": 2487.9,
+      "preco_10x": 248.79,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "cotacoes": {
         "FOR001": {
-          "custo": 1300,
-          "data": "2026-11-03"
+          "custo": 1475,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -8425,23 +8482,29 @@
       "categoria": "Fone",
       "condicao": "Lacrado",
       "status": "Disponível",
-      "fornecedor": "FOR002",
-      "custo": 730,
-      "preco_venda": 1065.9,
-      "preco_pix": 985.9,
-      "preco_cartao": 1065.9,
-      "preco_link": 1065.9,
-      "preco_10x": 106.59,
-      "lucro_pix": 255.9,
-      "lucro_cartao": 335.9,
+      "fornecedor": "FOR001",
+      "custo": 800,
+      "preco_venda": 1168.9,
+      "preco_pix": 1080.9,
+      "preco_cartao": 1168.9,
+      "preco_link": 1168.9,
+      "preco_10x": 116.89,
+      "lucro_pix": 280.9,
+      "lucro_cartao": 368.9,
       "cotacoes": {
         "FOR002": {
           "custo": 730,
           "data": "2026-11-03"
+        },
+        "FOR001": {
+          "custo": 800,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
-      "cores": [],
+      "cores": [
+        "Branco"
+      ],
       "origem": null,
       "garantia": null,
       "descricao": "",
@@ -8520,19 +8583,23 @@
       "categoria": "Apple Watch",
       "condicao": "Lacrado",
       "status": "Disponível",
-      "fornecedor": "FOR002",
-      "custo": 1700,
-      "preco_venda": 2609.9,
-      "preco_pix": 2350.9,
-      "preco_cartao": 2609.9,
-      "preco_link": 2750.9,
-      "preco_10x": 275.09,
-      "lucro_pix": 650.9,
-      "lucro_cartao": 650.9,
+      "fornecedor": "FOR001",
+      "custo": 1720,
+      "preco_venda": 2631.9,
+      "preco_pix": 2420.9,
+      "preco_cartao": 2631.9,
+      "preco_link": 2774.9,
+      "preco_10x": 277.49,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
       "cotacoes": {
         "FOR002": {
           "custo": 1700,
           "data": "2026-11-03"
+        },
+        "FOR001": {
+          "custo": 1720,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -8606,6 +8673,485 @@
       "cores": [
         "Alpine Loop"
       ],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "IPH-0111",
+      "nome": "iPhone 17 128GB",
+      "categoria": "iPhone",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 5500,
+      "preco_venda": 7049.9,
+      "preco_pix": 6350.9,
+      "preco_cartao": 7049.9,
+      "preco_link": 7430.9,
+      "preco_10x": 743.09,
+      "lucro_pix": 850.9,
+      "lucro_cartao": 850.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 5500,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [
+        "Branco",
+        "Preto",
+        "Roxo"
+      ],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "MCB-0011",
+      "nome": "MacBook Neo 8GB/256GB",
+      "categoria": "MacBook",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 5150,
+      "preco_venda": 6661.9,
+      "preco_pix": 6000.9,
+      "preco_cartao": 6661.9,
+      "preco_link": 7021.9,
+      "preco_10x": 702.19,
+      "lucro_pix": 850.9,
+      "lucro_cartao": 850.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 5150,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [
+        "Indigo",
+        "Silver"
+      ],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "IPH-0112",
+      "nome": "iPhone 16 Pro Max 512GB",
+      "categoria": "iPhone",
+      "condicao": "Seminovo",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 5100,
+      "preco_venda": 6605.9,
+      "preco_pix": 5950.9,
+      "preco_cartao": 6605.9,
+      "preco_link": 6962.9,
+      "preco_10x": 696.29,
+      "lucro_pix": 850.9,
+      "lucro_cartao": 850.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 5100,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": "80%+",
+      "cores": [],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "IPH-0113",
+      "nome": "iPhone 16 Plus 128GB",
+      "categoria": "iPhone",
+      "condicao": "Seminovo",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 3550,
+      "preco_venda": 4663.9,
+      "preco_pix": 4250.9,
+      "preco_cartao": 4663.9,
+      "preco_link": 4915.9,
+      "preco_10x": 491.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 3550,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": "90%+",
+      "cores": [],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "IPH-0114",
+      "nome": "iPhone 15 Pro 512GB",
+      "categoria": "iPhone",
+      "condicao": "Seminovo",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 3350,
+      "preco_venda": 4441.9,
+      "preco_pix": 4050.9,
+      "preco_cartao": 4441.9,
+      "preco_link": 4681.9,
+      "preco_10x": 468.19,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 3350,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": "84%+",
+      "cores": [],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "APW-0020",
+      "nome": "Apple Watch Series 12 46mm",
+      "categoria": "Apple Watch",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 3100,
+      "preco_venda": 4163.9,
+      "preco_pix": 3800.9,
+      "preco_cartao": 4163.9,
+      "preco_link": 4388.9,
+      "preco_10x": 438.89,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 3100,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [
+        "Black",
+        "Dark Bronze"
+      ],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "APW-0021",
+      "nome": "Apple Watch Series 12 42mm",
+      "categoria": "Apple Watch",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 2530,
+      "preco_venda": 3530.9,
+      "preco_pix": 3230.9,
+      "preco_cartao": 3530.9,
+      "preco_link": 3721.9,
+      "preco_10x": 372.19,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 2530,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [
+        "Light Gold"
+      ],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "APW-0022",
+      "nome": "Apple Watch Series 11 46mm",
+      "categoria": "Apple Watch",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 2500,
+      "preco_venda": 3497.9,
+      "preco_pix": 3200.9,
+      "preco_cartao": 3497.9,
+      "preco_link": 3686.9,
+      "preco_10x": 368.69,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 2500,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [
+        "Gold"
+      ],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "XMI-0084",
+      "nome": "POCO X8s 5G 8/256 Azul",
+      "categoria": "Xiaomi",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 2450,
+      "preco_venda": 3442.9,
+      "preco_pix": 3150.9,
+      "preco_cartao": 3442.9,
+      "preco_link": 3628.9,
+      "preco_10x": 362.89,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 2450,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "XMI-0085",
+      "nome": "Note15pro 5G 8/512 preto slim",
+      "categoria": "Xiaomi",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 2010,
+      "preco_venda": 2953.9,
+      "preco_pix": 2710.9,
+      "preco_cartao": 2953.9,
+      "preco_link": 3113.9,
+      "preco_10x": 311.39,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 2010,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "XMI-0086",
+      "nome": "Redmi note17 5G 8/256 preto azul roxo",
+      "categoria": "Xiaomi",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 1850,
+      "preco_venda": 2776.9,
+      "preco_pix": 2550.9,
+      "preco_cartao": 2776.9,
+      "preco_link": 2926.9,
+      "preco_10x": 292.69,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 1850,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "XMI-0087",
+      "nome": "Redmi note 17 8/256 azul preto purple",
+      "categoria": "Xiaomi",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 1475,
+      "preco_venda": 2359.9,
+      "preco_pix": 2175.9,
+      "preco_cartao": 2359.9,
+      "preco_link": 2487.9,
+      "preco_10x": 248.79,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 1475,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "XMI-0088",
+      "nome": "Poco c95pro 8/256 preto",
+      "categoria": "Xiaomi",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 1350,
+      "preco_venda": 2221.9,
+      "preco_pix": 2050.9,
+      "preco_cartao": 2221.9,
+      "preco_link": 2341.9,
+      "preco_10x": 234.19,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 1350,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "RLM-0016",
+      "nome": "Realme c75 5G 8/256 preto",
+      "categoria": "Realme",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 1275,
+      "preco_venda": 2137.9,
+      "preco_pix": 1975.9,
+      "preco_cartao": 2137.9,
+      "preco_link": 2253.9,
+      "preco_10x": 225.39,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 1275,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "XMI-0089",
+      "nome": "Note17 4G 4/128 preto roxo",
+      "categoria": "Xiaomi",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR001",
+      "custo": 1200,
+      "preco_venda": 2054.9,
+      "preco_pix": 1900.9,
+      "preco_cartao": 2054.9,
+      "preco_link": 2165.9,
+      "preco_10x": 216.59,
+      "lucro_pix": 700.9,
+      "lucro_cartao": 700.9,
+      "cotacoes": {
+        "FOR001": {
+          "custo": 1200,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [],
       "origem": null,
       "garantia": null,
       "descricao": "",
