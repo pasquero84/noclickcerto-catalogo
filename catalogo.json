@@ -2,8 +2,8 @@
   "meta": {
     "sistema": "NoClickCerto",
     "versao": "2.0",
-    "ultima_atualizacao": "2026-12-07",
-    "total_produtos": 302,
+    "ultima_atualizacao": "2026-12-08",
+    "total_produtos": 306,
     "whatsapp": "5512991048039",
     "instagram": "@noclickcerto.oficial",
     "prazo_entrega": "Até 3 dias úteis",
@@ -2544,7 +2544,7 @@
       "cotacoes": {
         "FOR002": {
           "custo": 110,
-          "data": "2026-11-03"
+          "data": "2026-12-07"
         }
       }
     },
@@ -6181,14 +6181,16 @@
           "data": "2026-12-07"
         },
         "FOR002": {
-          "custo": 8849,
-          "data": "2026-11-03"
+          "custo": 8850,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
       "cores": [
-        "Azul",
-        "Burgundy"
+        "Bordô",
+        "Glacial",
+        "Preto",
+        "Silver"
       ],
       "origem": null,
       "garantia": null,
@@ -6203,7 +6205,7 @@
       "nome": "MacBook Air M5 16/512",
       "categoria": "MacBook",
       "condicao": "Lacrado",
-      "status": "Disponível",
+      "status": "Consultar Disponibilidade",
       "fornecedor": "FOR001",
       "custo": 7750,
       "preco_venda": 9547.9,
@@ -6229,7 +6231,13 @@
       "destaque": false,
       "lancamento": false,
       "promocao": false,
-      "fotos": []
+      "fotos": [],
+      "auditoria_bloqueio": {
+        "em": "2026-12-08",
+        "motivos": [
+          "R$ 7.750 é menos da metade da mediana dos pares (R$ 22.075)"
+        ]
+      }
     },
     {
       "codigo": "IPH-0099",
@@ -6872,7 +6880,7 @@
       "promocao": false,
       "fotos": [],
       "auditoria_bloqueio": {
-        "em": "2026-12-07",
+        "em": "2026-12-08",
         "motivos": [
           "R$ 1.390 é menos da metade da mediana dos pares (R$ 2.900)"
         ]
@@ -7138,19 +7146,19 @@
       "categoria": "iPhone",
       "condicao": "Lacrado",
       "status": "Disponível",
-      "fornecedor": "FOR001",
-      "custo": 7650,
-      "preco_venda": 9436.9,
-      "preco_pix": 8500.9,
-      "preco_cartao": 9436.9,
-      "preco_link": 9946.9,
-      "preco_10x": 994.69,
+      "fornecedor": "FOR002",
+      "custo": 8450,
+      "preco_venda": 10324.9,
+      "preco_pix": 9300.9,
+      "preco_cartao": 10324.9,
+      "preco_link": 10882.9,
+      "preco_10x": 1088.29,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "cotacoes": {
         "FOR002": {
-          "custo": 7449,
-          "data": "2026-10-30"
+          "custo": 8450,
+          "data": "2026-12-07"
         },
         "FOR001": {
           "custo": 7650,
@@ -7159,7 +7167,10 @@
       },
       "bateria": null,
       "cores": [
-        "Bordo"
+        "Bordô",
+        "Glacial",
+        "Preto",
+        "Silver"
       ],
       "origem": null,
       "garantia": null,
@@ -7316,18 +7327,18 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR002",
-      "custo": 4449,
-      "preco_venda": 5882.9,
-      "preco_pix": 5299.9,
-      "preco_cartao": 5882.9,
-      "preco_link": 6200.9,
-      "preco_10x": 620.09,
+      "custo": 4499,
+      "preco_venda": 5938.9,
+      "preco_pix": 5349.9,
+      "preco_cartao": 5938.9,
+      "preco_link": 6259.9,
+      "preco_10x": 625.99,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "cotacoes": {
         "FOR002": {
-          "custo": 4449,
-          "data": "2026-11-03"
+          "custo": 4499,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -7849,26 +7860,25 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR002",
-      "custo": 7849,
-      "preco_venda": 9656.9,
-      "preco_pix": 8699.9,
-      "preco_cartao": 9656.9,
-      "preco_link": 10178.9,
-      "preco_10x": 1017.89,
+      "custo": 8000,
+      "preco_venda": 9824.9,
+      "preco_pix": 8850.9,
+      "preco_cartao": 9824.9,
+      "preco_link": 10355.9,
+      "preco_10x": 1035.59,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "cotacoes": {
         "FOR002": {
-          "custo": 7849,
-          "data": "2026-11-03"
+          "custo": 8000,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
       "cores": [
         "Midnight",
         "Silver",
-        "Skyblue",
-        "Starlight"
+        "Skyblue"
       ],
       "origem": null,
       "garantia": null,
@@ -7961,8 +7971,8 @@
       "lucro_cartao": 483.9,
       "cotacoes": {
         "FOR002": {
-          "custo": 949,
-          "data": "2026-11-03"
+          "custo": 950,
+          "data": "2026-12-07"
         },
         "FOR001": {
           "custo": 1050,
@@ -8217,24 +8227,23 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR002",
-      "custo": 2650,
-      "preco_venda": 3664.9,
-      "preco_pix": 3350.9,
-      "preco_cartao": 3664.9,
-      "preco_link": 3862.9,
-      "preco_10x": 386.29,
+      "custo": 2600,
+      "preco_venda": 3608.9,
+      "preco_pix": 3300.9,
+      "preco_cartao": 3608.9,
+      "preco_link": 3803.9,
+      "preco_10x": 380.39,
       "lucro_pix": 700.9,
       "lucro_cartao": 700.9,
       "cotacoes": {
         "FOR002": {
-          "custo": 2650,
-          "data": "2026-11-03"
+          "custo": 2600,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
       "cores": [
-        "Dark Bronze",
-        "Light Gold"
+        "Preto"
       ],
       "origem": null,
       "garantia": null,
@@ -8551,23 +8560,24 @@
       "condicao": "Lacrado",
       "status": "Disponível",
       "fornecedor": "FOR002",
-      "custo": 15499,
-      "preco_venda": 18148.9,
-      "preco_pix": 16349.9,
-      "preco_cartao": 18148.9,
-      "preco_link": 19129.9,
-      "preco_10x": 1912.99,
+      "custo": 17400,
+      "preco_venda": 20258.9,
+      "preco_pix": 18250.9,
+      "preco_cartao": 20258.9,
+      "preco_link": 21353.9,
+      "preco_10x": 2135.39,
       "lucro_pix": 850.9,
       "lucro_cartao": 850.9,
       "cotacoes": {
         "FOR002": {
-          "custo": 15499,
-          "data": "2026-11-02"
+          "custo": 17400,
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
       "cores": [
-        "Silver"
+        "Silver",
+        "Spaceblack"
       ],
       "origem": null,
       "garantia": null,
@@ -8666,7 +8676,7 @@
       "cotacoes": {
         "FOR002": {
           "custo": 4449,
-          "data": "2026-11-03"
+          "data": "2026-12-07"
         }
       },
       "bateria": null,
@@ -9178,6 +9188,138 @@
       "cotacoes": {
         "FOR001": {
           "custo": 4250,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "MCB-0012",
+      "nome": "MacBook Pro M5 Pro 16\" (18CPU/20GPU/48 RAM/1TB SSD)",
+      "categoria": "MacBook",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR002",
+      "custo": 25450,
+      "preco_venda": 29194.9,
+      "preco_pix": 26300.9,
+      "preco_cartao": 29194.9,
+      "preco_link": 30772.9,
+      "preco_10x": 3077.29,
+      "lucro_pix": 850.9,
+      "lucro_cartao": 850.9,
+      "cotacoes": {
+        "FOR002": {
+          "custo": 25450,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [
+        "Spaceblack"
+      ],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "MCB-0013",
+      "nome": "MacBook Air M5 15\" (10CPU/8GPU/16 RAM/512GB SSD)",
+      "categoria": "MacBook",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR002",
+      "custo": 9700,
+      "preco_venda": 11711.9,
+      "preco_pix": 10550.9,
+      "preco_cartao": 11711.9,
+      "preco_link": 12344.9,
+      "preco_10x": 1234.49,
+      "lucro_pix": 850.9,
+      "lucro_cartao": 850.9,
+      "cotacoes": {
+        "FOR002": {
+          "custo": 9700,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [
+        "Midnight",
+        "Silver",
+        "Starlight"
+      ],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "IPD-0004",
+      "nome": "iPad Air M4 11\" 128GB WIFI",
+      "categoria": "iPad",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR002",
+      "custo": 4900,
+      "preco_venda": 6383.9,
+      "preco_pix": 5750.9,
+      "preco_cartao": 6383.9,
+      "preco_link": 6728.9,
+      "preco_10x": 672.89,
+      "lucro_pix": 850.9,
+      "lucro_cartao": 850.9,
+      "cotacoes": {
+        "FOR002": {
+          "custo": 4900,
+          "data": "2026-12-07"
+        }
+      },
+      "bateria": null,
+      "cores": [
+        "Spacegray"
+      ],
+      "origem": null,
+      "garantia": null,
+      "descricao": "",
+      "destaque": false,
+      "lancamento": false,
+      "promocao": false,
+      "fotos": []
+    },
+    {
+      "codigo": "ACS-0021",
+      "nome": "Airtag Gen2 Pack com 4",
+      "categoria": "Acessório",
+      "condicao": "Lacrado",
+      "status": "Disponível",
+      "fornecedor": "FOR002",
+      "custo": 600,
+      "preco_venda": 876.9,
+      "preco_pix": 810.9,
+      "preco_cartao": 876.9,
+      "preco_link": 876.9,
+      "preco_10x": 87.69,
+      "lucro_pix": 210.9,
+      "lucro_cartao": 276.9,
+      "cotacoes": {
+        "FOR002": {
+          "custo": 600,
           "data": "2026-12-07"
         }
       },
